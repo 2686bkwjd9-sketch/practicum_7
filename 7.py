@@ -1,0 +1,11 @@
+s = int(input())
+n = s
+if n < 1:
+    print('неверно')
+else:
+    while n%2==0:
+        n //=2
+    if n == 1:
+        print('верно')
+    else:
+        print('неверно')
